@@ -1,0 +1,17 @@
+{
+    "name": "jiajin/php-hello-app",
+    "autoload": {
+        "psr-4": {
+            "Jiajin\\PhpHelloApp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "jiajin Zhang",
+            "email": "105967281@student.swin.edu.au"
+        }
+    ],
+    "require": {
+        "app-insights-php/application-insights": "^0.5.1"
+    }
+}
